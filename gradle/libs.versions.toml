@@ -4,7 +4,7 @@ metadata.format.version = "1.1"
 
 paper = "26.3.build.262-stable"
 
-runtask = "3.1.0"
+runtask = "3.2.0"
 
 miniplaceholders = "3.2.0"
 adventure = "5.2.0"
